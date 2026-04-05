@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# MediaPipe model – large binary, auto-downloaded on first run
+models/
+
+# Kaggle dataset – too large for version control
+kaggleDS/
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
